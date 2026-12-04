@@ -1,4 +1,3 @@
-$json = @'
 {
   "name": "recipe-sharing-backend",
   "version": "1.0.0",
@@ -26,5 +25,3 @@ $json = @'
     "coverageDirectory": "coverage"
   }
 }
-'@
-[System.IO.File]::WriteAllText("$PWD\package.json", $json)
