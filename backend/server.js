@@ -90,7 +90,7 @@ app.delete('/api/recipes/:id', (req, res) => {
 // Health check endpoint
 app.get('/api/health', (req, res) => {
   res.json({ 
-    status: 'healthy', 
+    status: 'broken', 
     timestamp: new Date().toISOString(),
     port: PORT 
   });
